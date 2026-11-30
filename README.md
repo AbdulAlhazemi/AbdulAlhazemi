@@ -2,15 +2,22 @@
   <h1 align="center">Hi 👋, I'm Abdulmajeed Ali</h1>
 </p>
 
-I’m a passionate Software Engineer and Postgraduate Student in Computer Science with expertise in Node.js, TypeScript, C#, ASP.NET, .NET, and NoSQL Databases. My core strength lies in developing scalable, high-performance backend systems, crafting resilient RESTful APIs, and architecting robust server-side solutions to power modern applications.
+### Hi, I'm Abdulmajeed (Majeed)
 
-In addition to backend development, I am deeply passionate about Web Development, IoT, Cloud Computing, Quantum Computing, and Machine Learning. I thrive on exploring how these cutting-edge fields can integrate with backend systems to drive innovation and solve complex challenges.
+Machine Learning Engineer and MS in Computer Science student at the **University of Colorado Boulder** (4.0 GPA, Graduate Certificate in AI). I build end-to-end machine learning, deep learning, and computer vision pipelines backed by production software engineering fundamentals.
 
-As a self-motivated learner, I continuously expand my technical knowledge to stay at the forefront of technological advancements. My projects demonstrate my ability to transform complex ideas into functional, scalable, and impactful backend solutions.
+#### Current Focus
+- **Machine Learning & Deep Learning:** Tabular modeling, computer vision, NLP, and leak-free experimentation pipelines.
+- **Applied AI Engineering:** Founder & Lead Engineer at **NexusLearn**, an AI-powered study platform built with RAG workflows, PostgreSQL, and production APIs.
+- **Competitive ML:** Benchmarking regression and modeling workflows on Kaggle.
 
-I believe in writing clean, efficient, and maintainable code, prioritizing scalability, performance, and security. My goal is to deliver exceptional quality in every project and contribute to meaningful technological advancements.
+#### Core Stack
+- **ML & Data:** Python, PyTorch, TensorFlow/Keras, Scikit-Learn, LightGBM, XGBoost, Pandas, NumPy
+- **AI & LLMs:** LangChain, LangGraph, OpenAI API, ChromaDB
+- **Backend & Tools:** Node.js, Flask, PostgreSQL, SQL, Docker, Git
 
-I’m always excited to collaborate on challenging projects that leverage emerging technologies. Feel free to explore my repositories or connect to discuss exciting opportunities!
+#### Connect
+[Kaggle](https://kaggle.com/your-handle) · [LinkedIn](https://linkedin.com/in/your-handle) · [NexusLearn](https://nexuslearn.io) · [X](https://x.com/your-handle)
 
 
 <div align="center">
@@ -22,8 +29,4 @@ I’m always excited to collaborate on challenging projects that leverage emergi
   
 ![](https://github-readme-stats.vercel.app/api?username=AbdulAlhazemi&theme=dark&hide_border=false&include_all_commits=false&count_private=false)
 
-</div>
-<div align="center">
-  <img src="https://profile-counter.glitch.me/AbdulAlhazemi/count.svg?"  />
-</div>
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+
