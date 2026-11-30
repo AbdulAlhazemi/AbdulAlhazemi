@@ -12,29 +12,6 @@ I believe in writing clean, efficient, and maintainable code, prioritizing scala
 
 I’m always excited to collaborate on challenging projects that leverage emerging technologies. Feel free to explore my repositories or connect to discuss exciting opportunities!
 
-- 📫 How to reach me: [abdulmajeedalhazemi@gmail.com](mailto:abdulmajeedalhazemi@gmail.com)
-- 📄 Know about my experiences: [LinkedIn profile](https://www.linkedin.com/in/abdulmajeed-alhazemi-93b342229/)
-  
-<p align="left">Connect with me:</p>
-<p align="left">
-<a href="https://twitter.com/abdulalhazemi" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/twitter.svg" alt="abdulalhazemi" height="30" width="40" /></a>
-<a href="https://linkedin.com/in/abdul.alhazemi" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="abdul.alhazemi" height="30" width="40" /></a>
-<a href="https://stackoverflow.com/users/abdul.alhazemi" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/stack-overflow.svg" alt="abdul.alhazemi" height="30" width="40" /></a>
-<a href="https://instagram.com/abdul.alhazemi" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="abdul.alhazemi" height="30" width="40" /></a>
-<a href="https://www.leetcode.com/abdul.alhazemi" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/leet-code.svg" alt="abdul.alhazemi" height="30" width="40" /></a>
-</p>
-
-
-<div align="left">
-<p align="left">📊 GitHub Stats:</p>
-
-</div>
-
-<div align="center">
-  
-![](https://github-readme-streak-stats.herokuapp.com/?user=AbdulAlhazemi&theme=dark&hide_border=false)<br/>
-
-</div>
 
 <div align="center">
   
