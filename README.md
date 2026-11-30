@@ -16,9 +16,6 @@ Machine Learning Engineer and MS in Computer Science student at the **University
 - **AI & LLMs:** LangChain, LangGraph, OpenAI API, ChromaDB
 - **Backend & Tools:** Node.js, Flask, PostgreSQL, SQL, Docker, Git
 
-#### Connect
-[Kaggle](https://kaggle.com/your-handle) · [LinkedIn](https://linkedin.com/in/your-handle) · [NexusLearn](https://nexuslearn.io) · [X](https://x.com/your-handle)
-
 
 <div align="center">
   
