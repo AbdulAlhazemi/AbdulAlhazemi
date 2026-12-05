@@ -1,7 +1,3 @@
-<p align="center">
-  <h1 align="center">Hi 👋, I'm Abdulmajeed Ali</h1>
-</p>
-
 ### Hi, I'm Abdulmajeed (Majeed)
 
 Machine Learning Engineer and MS in Computer Science student at the **University of Colorado Boulder** (4.0 GPA, Graduate Certificate in AI). I build end-to-end machine learning, deep learning, and computer vision pipelines backed by production software engineering fundamentals.
